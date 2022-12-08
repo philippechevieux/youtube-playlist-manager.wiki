@@ -1,22 +1,22 @@
 # Changelog
 ## Version 1.1.X
-### State of progress
+### 🔎 | State
 Currently in developpement.
 
-### New features
+### 🎉 | New features
 * ...
 
-### Screenshots
+### 📷 | Screenshots
 <details>
 <summary>Open</summary>
 <br>
 </details>
 
 ## Version 1.0.X
-### State of progress
+### 🔎 | State
 Currently deployed in production.
 
-### New features
+### 🎉 | New features
 * Login with Google Identity Services SDK
 * Translations (FR / EN)
 * Retrieve and display playlists
@@ -25,7 +25,7 @@ Currently deployed in production.
 * Add button to edit playlist info (Title, description, status)
 * And much more ...
 
-### Screenshots
+### 📷 | Screenshots
 <details>
 <summary>Open</summary>
 <br>
