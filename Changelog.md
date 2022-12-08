@@ -14,6 +14,7 @@ Currently deployed in production.
 * Retrieve and display playlists items
 * Add button to move or copy a video to an other playlist
 * Add button to edit playlist info (Title, description, status)
+* And much more ...
 
 ### Screenshots
 
