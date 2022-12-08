@@ -7,7 +7,10 @@ Currently in developpement.
 * ...
 
 ### Screenshots
-...
+<details>
+<summary>Open</summary>
+<br>
+</details>
 
 ## Version 1.0.X
 ### State of progress
@@ -23,4 +26,14 @@ Currently deployed in production.
 * And much more ...
 
 ### Screenshots
-[[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/logo192.png|alt=octocat]]
+<details>
+<summary>Open</summary>
+<br>
+[[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.0.0/loginscreen.png|alt=loginscreen|width=50)]]
+[[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.0.0/home.png|alt=home)]]
+[[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.0.0/edit-playlist.png|alt=edit playlist)]]
+[[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.0.0/open-playlist.png|alt=open playlist)]]
+[[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.0.0/video-options.png|alt=video options)]]
+[[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.0.0/home-menu.png|alt=home menu)]]
+[[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.0.0/user-preferences.png|alt=userpreferences)]]
+</details>
