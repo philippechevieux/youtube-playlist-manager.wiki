@@ -3,6 +3,12 @@
 ### State of progress
 Currently in developpement.
 
+### New features
+* ...
+
+### Screenshots
+...
+
 ## Version 1.0.X
 ### State of progress
 Currently deployed in production.
@@ -17,4 +23,4 @@ Currently deployed in production.
 * And much more ...
 
 ### Screenshots
-
+...
