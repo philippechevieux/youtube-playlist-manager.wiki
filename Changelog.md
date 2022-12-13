@@ -5,7 +5,7 @@ Currently deployed in production.
 
 ### 🎉 | New features
 * Add a bottom player to listen to videos
-* Add button to create and delete a playlist
+* Add a button to create and delete a playlist
 * Update of the whole UI 
 
 ### 📷 | Screenshots
@@ -23,8 +23,8 @@ Not used anymore.
 * Translations (FR / EN)
 * Retrieve and display playlists
 * Retrieve and display playlists items
-* Add button to move or copy a video to an other playlist
-* Add button to edit playlist info (Title, description, status)
+* Add a button to move or copy a video to an other playlist
+* Add a button to edit playlist info (Title, description, status)
 * And much more ...
 
 ### 📷 | Screenshots
