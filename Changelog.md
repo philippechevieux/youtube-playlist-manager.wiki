@@ -4,7 +4,9 @@
 Currently deployed in production.
 
 ### 🎉 | New features
-* ...
+* Add a bottom player to listen to videos
+* Add button to create and delete a playlist
+* Update of the whole UI 
 
 ### 📷 | Screenshots
 <details>
