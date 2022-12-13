@@ -15,6 +15,14 @@ Currently deployed in production.
 <details>
 <summary>Open</summary>
 <br>
+[[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.1.0/loginscreen.png|alt=loginscreen)]]
+[[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.1.0/home-mosaic.png|alt=home mosaic)]]
+[[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.1.0/home-list.png|alt=home list)]]
+[[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.1.0/create-playlist.png|alt=create playlist)]]
+[[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.1.0/open-playlist.png|alt=open playlist)]]
+[[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.1.0/bottom-player.png|alt=bottom player)]]
+[[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.1.0/bottom-player-extended.png|alt=bottom player extended)]]
+[[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.1.0/user-preferences.png|alt=user preferences)]]
 </details>
 
 ## Version 1.0.X
