@@ -1,4 +1,7 @@
-# Changelog
+## Version 1.2.X
+### 🔎 | State
+Not planned yet.
+
 ## Version 1.1.X
 ### 🔎 | State
 Currently deployed in production.
