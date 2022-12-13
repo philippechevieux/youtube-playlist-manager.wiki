@@ -1,7 +1,7 @@
 # Changelog
 ## Version 1.1.X
 ### 🔎 | State
-Currently in developpement.
+Currently deployed in production.
 
 ### 🎉 | New features
 * ...
@@ -14,7 +14,7 @@ Currently in developpement.
 
 ## Version 1.0.X
 ### 🔎 | State
-Currently deployed in production.
+Not used anymore.
 
 ### 🎉 | New features
 * Login with Google Identity Services SDK
