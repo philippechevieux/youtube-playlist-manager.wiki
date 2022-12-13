@@ -2,6 +2,8 @@
 ### 🔎 | State
 Not planned yet.
 
+<br>
+
 ## Version 1.1.X
 ### 🔎 | State
 Currently deployed in production.
@@ -24,6 +26,8 @@ Currently deployed in production.
 [[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.1.0/bottom-player-extended.png|alt=bottom player extended)]]
 [[https://github.com/philippechevieux/youtube-playlist-manager/blob/master/public/screenshots/1.1.0/user-preferences.png|alt=user preferences)]]
 </details>
+
+<br>
 
 ## Version 1.0.X
 ### 🔎 | State
